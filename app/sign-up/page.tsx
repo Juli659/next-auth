@@ -19,7 +19,8 @@ import Link from 'next/link';
 import { toast } from 'sonner';
 import { useRouter } from 'next/navigation';
 import { TriangleAlert } from 'lucide-react';
-import
+import { signIn } from 'next-auth/react';
+
 
 const SignUp = () => {
     const [form, setForm] = useState({
@@ -55,6 +56,7 @@ const SignUp = () => {
             setError(data.message);
             setPending(false);
         }
+    
     };
     const handleProvider = (
         event: React.MouseEvent<HTMLButtonElement>,

@@ -5,6 +5,7 @@ interface IUser extends Document {
     password?: string;
     name: string;
     id: string;
+    image?: string;
 }
 
 const userSchema: Schema<IUser> = new mongoose.Schema({
@@ -21,6 +22,9 @@ const userSchema: Schema<IUser> = new mongoose.Schema({
         type: String, 
         required: false 
     },
+    image: {
+        type: String,
+    }
     
     
 });

@@ -28,9 +28,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 >
   
     <Toaster />
-    {children}
- 
-</body>
+    <AuthProvider>
+      {children}
+    </AuthProvider>
+  </body>
    </html> 
   );
 }
